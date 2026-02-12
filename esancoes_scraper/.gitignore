@@ -1,0 +1,12 @@
+# Arquivos de saída (gerados pelo scraper)
+output/*.csv
+output/*.json
+output/*.xlsx
+output/*.log
+
+# Screenshots de debug
+debug/*.png
+
+# Python
+__pycache__/
+*.pyc
